@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "libCompEmp", "libCompEmp\libCompEmp.csproj", "{C47B9ABF-8F18-4175-B8D7-BEEAC53D1FD4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "libCompEmp.Tests", "libCompEmp.Tests\libCompEmp.Tests.csproj", "{5650D756-2312-47A9-B7B3-A98EA6EA8F98}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CEConsole", "CEConsole\CEConsole.csproj", "{B4AF4093-6780-449D-BF6D-720E907B4DE9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C47B9ABF-8F18-4175-B8D7-BEEAC53D1FD4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C47B9ABF-8F18-4175-B8D7-BEEAC53D1FD4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C47B9ABF-8F18-4175-B8D7-BEEAC53D1FD4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C47B9ABF-8F18-4175-B8D7-BEEAC53D1FD4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5650D756-2312-47A9-B7B3-A98EA6EA8F98}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5650D756-2312-47A9-B7B3-A98EA6EA8F98}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5650D756-2312-47A9-B7B3-A98EA6EA8F98}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5650D756-2312-47A9-B7B3-A98EA6EA8F98}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B4AF4093-6780-449D-BF6D-720E907B4DE9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B4AF4093-6780-449D-BF6D-720E907B4DE9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B4AF4093-6780-449D-BF6D-720E907B4DE9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B4AF4093-6780-449D-BF6D-720E907B4DE9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6626109D-CCD3-4269-B76A-51446C36CF0B}
+	EndGlobalSection
+EndGlobal
